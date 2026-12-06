@@ -3,7 +3,7 @@
 Author: Hirotaka Tominaga. Version v1.0.0 (2026-12-06). Repository: https://github.com/tominagahirotaka/extensive-chaos-without-clusters.
 Data: https://doi.org/10.5281/zenodo.24887442 (Zenodo, v1.0.0). Code and data carry the same version number.
 Citation: H. Tominaga, "Extensive Chaos without Clusters in Globally Coupled Excitable Elements with Repulsive
-Interactions" (submitted to Chaos), and the Zenodo record above.
+Interactions" (submitted to Chaos, manuscript CHA26-AR-03787), and the Zenodo record above.
 
 This repository contains the scripts from which the figures and the numbers of the paper can be regenerated from stored
 numerical outputs (Stage A), and the scripts that produced those outputs (Stage B). The stored outputs are archived
