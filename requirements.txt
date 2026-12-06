@@ -1,0 +1,7 @@
+# Versions used for the Stage A regeneration on 2026-12-05 (Python 3.12.15).
+# Original computations: Python 3.12, NumPy 2.5.4, SciPy 1.17.1, Numba 0.68.0, OpenBLAS 0.3.34 (see README).
+numpy==2.5.4
+scipy==1.17.1
+matplotlib==3.11.2
+pillow==13.0.0
+numba==0.68.0   # also Stage A (paper6_fig1_raster.py integrates N = 100 through paper6_lifetime.advance)
